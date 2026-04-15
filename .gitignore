@@ -1,0 +1,24 @@
+# Environment files - never upload these
+backend/.env
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+dashboard/node_modules/
+build/
+dashboard/build/
+
+# Database
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

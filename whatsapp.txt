@@ -1,0 +1,6 @@
+# Do not put real Twilio or API secrets in this file — GitHub will block the push.
+# Put credentials in backend/.env (see backend/app/config.py). Example variable names:
+# TWILIO_ACCOUNT_SID=
+# TWILIO_AUTH_TOKEN=
+# TWILIO_WHATSAPP_NUMBER=
+# GROQ_API_KEY=
